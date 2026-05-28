@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PokéStats & Evolution Tracker | Aesthetic Edition</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header>
+        <h1>PokéStats Tracker</h1>
+        <p>Eksplorasi basis data dan silsilah evolusi Pokémon generasi awal.</p>
+        <div class="search-container">
+          <input
+            type="text"
+            id="search-input"
+            placeholder="Cari nama atau nomor ID..."
+          />
+        </div>
+      </header>
+
+      <main>
+        <div id="pokemon-grid"></div>
+      </main>
+    </div>
+
+    <div class="modal-overlay" id="modal-overlay">
+      <div class="modal-content">
+        <button class="close-modal" id="close-modal">&times;</button>
+        <div id="modal-body-content"></div>
+      </div>
+    </div>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
